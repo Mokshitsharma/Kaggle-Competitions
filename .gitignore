@@ -1,0 +1,6 @@
+# Kaggle competition data (download from Kaggle) and training logs
+train.csv
+test.csv
+sample_submission.csv
+catboost_info/
+.ipynb_checkpoints/
