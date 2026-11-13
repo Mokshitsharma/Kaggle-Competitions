@@ -1,5 +1,20 @@
-# Kaggle Playground Competitions
+<!-- readme-refresh 2026-11 -->
+<div align="center">
 
+# 🏆 Kaggle Competitions
+
+**Two Kaggle Playground entries**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /> <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge" alt="XGBoost" /> <img src="https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge" alt="CatBoost" /> <img src="https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge" alt="LightGBM" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+
+</div>
+
+## ✨ Highlights
+
+- Student score regression: stacked HistGradientBoosting + XGBoost under a ridge meta-model
+- Diabetes classification over 26 health features: blended CatBoost and LightGBM
+
+<!-- body -->
 Two Kaggle Playground entries (January 2026).
 
 | Folder | Task | Approach |
@@ -9,3 +24,7 @@ Two Kaggle Playground entries (January 2026).
 
 Each folder has the notebooks and the submitted predictions. The competition data (`train.csv`, `test.csv`,
 `sample_submission.csv`) is not included; download it from the competition page on Kaggle into the folder.
+
+---
+
+<div align="center"><sub>Built by <a href="https://github.com/Mokshitsharma">Mokshit Sharma</a> · <a href="https://mokshitsharma27.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/mokshit-sharma-75b5ab305">LinkedIn</a></sub></div>
